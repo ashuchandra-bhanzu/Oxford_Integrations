@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BODMAS Battle Run</title>
+    <link rel="stylesheet" href="./bodmas.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <div id="celebration" class="celebration" aria-live="polite"></div>
+      <header class="top-bar">
+        <a href="../place-value/index.html">Place Value</a>
+        <div>
+          <p class="eyebrow">Tap the next move</p>
+          <h1>BODMAS Battle Run</h1>
+        </div>
+        <button id="newRoundBtn" type="button">New Run</button>
+      </header>
+
+      <section class="score-strip" aria-label="Game score">
+        <div><span id="score">0</span><small>Score</small></div>
+        <div><span id="streak">0</span><small>Streak</small></div>
+        <div><span id="lives">3</span><small>Lives</small></div>
+      </section>
+
+      <section class="arena" aria-labelledby="arena-title">
+        <div class="arena-heading">
+          <p class="eyebrow">Mission <span id="missionNumber">1</span></p>
+          <h2 id="arena-title">Choose the first move</h2>
+          <div class="timer-clock" aria-label="Timer">
+            <span aria-hidden="true">⏱️</span>
+            <strong id="timer">60</strong>
+          </div>
+        </div>
+
+        <div id="funReaction" class="fun-reaction" aria-live="polite"></div>
+        <div class="expression-wrap">
+          <div id="expression" class="expression" aria-label="Expression"></div>
+          <div id="stepBadge" class="step-badge">Step 1 of 3</div>
+        </div>
+        <div id="calculationReveal" class="calculation-reveal" aria-live="polite">Pick a move to calculate it.</div>
+        <div id="targets" class="targets" aria-label="Operation choices"></div>
+
+        <div class="result-line">
+          <span id="message">Ready?</span>
+          <strong id="finalAnswer">Answer: ?</strong>
+        </div>
+      </section>
+
+      <section class="boss-panel" aria-label="Progress">
+        <div class="boss-top">
+          <span>Run Progress</span>
+          <strong id="progressText">0 / 5</strong>
+        </div>
+        <div class="progress-track">
+          <div id="progressBar" class="progress-fill"></div>
+        </div>
+      </section>
+
+      <section class="rules-card" aria-label="Game rules">
+        <h2>Game Rules</h2>
+        <ul>
+          <li>🎯 Tap the move BODMAS wants next.</li>
+          <li>✨ The last tiny step solves itself. No free points there.</li>
+          <li>❤️ Wrong tap costs a life, but the run keeps going.</li>
+          <li>🎉 Keep a streak for party-popper moments.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="./bodmas.js"></script>
+  </body>
+</html>
